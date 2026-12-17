@@ -1,4 +1,4 @@
-<img src="icon.png" alt="SQL Sequencer logo" width="96" align="right">
+<img src="icon.png" alt="SQL Sequencer logo" width="50" align="right">
 
 
 
