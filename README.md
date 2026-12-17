@@ -40,3 +40,9 @@ The installer isn't code-signed yet, so Windows SmartScreen may say "Windows pro
 ## Feedback
 
 Found a bug or want a feature? [Open an issue](https://github.com/ABIRAJ-JUNIOR/SQLSequencer/issues).
+
+In the app, **Help → About SQL Sequencer → Copy Version Info** copies the details to paste into the issue.
+
+## Developer
+
+Made by **Abiraj** ([@ABIRAJ-JUNIOR](https://github.com/ABIRAJ-JUNIOR)). © 2026 Abiraj.
