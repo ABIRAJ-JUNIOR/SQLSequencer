@@ -1,5 +1,7 @@
 <img src="icon.png" alt="SQL Sequencer logo" width="96" align="right">
 
+
+
 # SQL Sequencer
 
 A Windows desktop app that runs a list of SQL Server scripts **in exactly the order you choose**, one after another, with progress, clear error reporting and a saved execution history.
